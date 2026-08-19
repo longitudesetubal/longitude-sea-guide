@@ -341,7 +341,7 @@ function renderSpeciesList() {
         return `
             <a href="${detailPage}?id=${item.id}&source=${source}" class="species-card">
                 <div class="species-image-wrap">
-                    <img src="${item.image}" alt="${name}" loading="lazy" onerror="this.style.display='none'">
+                    <img src=${item.image}?v=2 alt="${name}" loading="lazy" onerror="this.style.display='none'">
                 </div>
                 <div class="species-content">
                     <h3 class="species-name">${name}</h3>
