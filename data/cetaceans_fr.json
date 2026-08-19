@@ -1,0 +1,62 @@
+[
+  {
+    "id": "bottlenose",
+    "name": "Grand dauphin",
+    "scientificName": "Tursiops truncatus",
+    "subtitle": "Résident de l'estuaire du Sado",
+    "image": "images/cetaceans/bottlenose.jpg",
+    "description": "Le dauphin commun est l'espèce emblématique de l'estuaire du Sado. La population résidente est l'une des rares communautés estuariennes d'Europe et représente un des principaux symboles naturels de la région de Setúbal.",
+    "length": "2,5–4 m",
+    "weight": "200–650 kg",
+    "diet": "Poissons, calmars et seiches",
+    "lifespan": "40–50 ans",
+    "status": "Préoccupation mineure (IUCN)",
+    "whereToSee": "Dans l'estuaire du Sado tout au long de l'année. On peut aussi l'observer en sortie vers l'océan lors des navigations.",
+    "curiosity": "Comme une empreinte digitale, chaque nageoire dorsale porte des marques uniques permettant d'identifier individuellement chaque dauphin au fil de sa vie."
+  },
+  {
+    "id": "common",
+    "name": "Dauphin commun",
+    "scientificName": "Delphinus delphis",
+    "subtitle": "Espèce fréquemment observée",
+    "image": "images/cetaceans/common.jpg",
+    "description": "C'est la deuxième espèce la plus observée lors de nos excursions. Elle vit en grands groupes et est connue pour sa vitesse, son énergie et ses sauts fréquents près des embarcations.",
+    "length": "1,9–2,5 m",
+    "weight": "70–135 kg",
+    "diet": "Poissons, calmars et petits céphalopodes",
+    "lifespan": "25–35 ans",
+    "status": "Préoccupation mineure (IUCN)",
+    "whereToSee": "Plus fréquent en pleine mer. Observé régulièrement lors des sorties en Atlantique.",
+    "curiosity": "Peut nager à plus de 50 km/h et est l'une des espèces les plus agiles de l'océan. Lorsqu'ils sont détendus, ils s'approchent souvent de la proue pour profiter de la vague créée par le bateau."
+  },
+  {
+    "id": "striped",
+    "name": "Dauphin listé",
+    "scientificName": "Stenella coeruleoalba",
+    "subtitle": "Espèce océanique très active",
+    "image": "images/cetaceans/striped.jpg",
+    "description": "Le dauphin listé est une espèce typiquement océanique vivant en eaux profondes. Il est très actif, se déplace rapidement et effectue souvent des sauts spectaculaires à la surface.",
+    "length": "2,0–2,6 m",
+    "weight": "90–150 kg",
+    "diet": "Poissons, calmars et crustacés",
+    "lifespan": "35–45 ans",
+    "status": "Préoccupation mineure (IUCN)",
+    "whereToSee": "Espèce océanique. Apparaît occasionnellement lorsque la mer est calme et que le bateau navigue au large.",
+    "curiosity": "Doit son nom aux bandes sombres qui parcourent les flancs depuis les yeux jusqu'aux nageoires."
+  },
+  {
+  "id": "orca",
+  "name": "Orque",
+  "scientificName": "Orcinus orca",
+  "subtitle": "Visiteur occasionnel de la côte portugaise",
+  "image": "images/cetaceans/orca.jpg",
+  "description": "Bien que rare sur la côte portugaise, l'orque peut être observée lors de la migration du thon rouge. Les individus qui passent par la péninsule Ibérique appartiennent à la population d'orques ibériques, connue pour sa spécialisation dans la chasse de cette espèce.",
+  "length": "5,5–9 m",
+  "weight": "3–6 tonnes",
+  "diet": "Principalement thon rouge, mais aussi d'autres poissons et céphalopodes",
+  "lifespan": "50–80 ans",
+  "status": "En danger critique (population d'orques ibériques)",
+  "whereToSee": "Observation très rare. Peut apparaître lors du passage des bancs de thon rouge au large de la côte portugaise.",
+  "curiosity": "Les observations d'orques sur la côte portugaise sont souvent liées à la migration du thon rouge, leur proie préférée dans la péninsule Ibérique."
+}
+]

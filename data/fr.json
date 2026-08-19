@@ -1,0 +1,156 @@
+{
+  "siteTitle": "Longitude Sea Guide",
+  "tagline": "Découvrez la vie marine et le littoral de l'Arrábida",
+
+  "cetaceans": {
+    "title": "🐬 Cétacés",
+    "description": "Découvrez les espèces que vous pouvez rencontrer lors de l'excursion."
+  },
+
+  "birds": {
+    "title": "🦅 Oiseaux marins",
+    "description": "Découvrez les oiseaux les plus emblématiques de la côte de l'Arrábida."
+  },
+
+  "arrabida": {
+    "title": "🏞 Arrábida",
+    "description": "Explorez son histoire, sa géologie et ses lieux remarquables."
+  },
+
+  "faq": {
+  "title": "❓ FAQ",
+  "description": "Quelques faits intéressants sur les dauphins, la Serra da Arrábida et le Parque Marino Professor Luiz Saldanha.",
+
+  "faq_q1": "Comment dorment les dauphins ?",
+  "faq_a1": "Les dauphins dorment avec une seule moitié de leur cerveau à la fois, un processus appelé sommeil uni-hémisphérique. Pendant qu'une moitié se repose, l'autre reste éveillée pour contrôler la respiration, surveiller l'environnement et assurer la sécurité du groupe.",
+
+  "faq_q2": "Puis-je nager avec des dauphins sauvages ?",
+  "faq_a2": "Non. Au Portugal, il est interdit de nager ou d'interagir avec des dauphins sauvages. Cette réglementation protège les animaux des perturbations, réduit le stress et leur permet de conserver leurs comportements naturels.",
+
+  "faq_q3": "Pourquoi les dauphins nagent-ils près des bateaux ?",
+  "faq_a3": "De nombreuses espèces profitent de la vague d'étrave créée par les embarcations pour se déplacer avec moins d'effort. De plus, les dauphins sont très curieux et peuvent s'approcher simplement pour explorer leur environnement.",
+
+  "faq_q4": "Quel âge a la Serra da Arrábida ?",
+  "faq_a4": "La formation géologique de la Serra da Arrábida a commencé il y a environ 150 millions d'années, durant le Jurassique. Le mouvement des plaques tectoniques a façonné le paysage que nous connaissons aujourd'hui.",
+
+  "faq_q5": "Pourquoi Arrábida fait-elle partie de la Réserve de biosphère de l'UNESCO ?",
+  "faq_a5": "Arrábida fait partie de la Réserve de biosphère en raison de sa diversité exceptionnelle d'habitats, d'espèces et de paysages. Cette reconnaissance favorise la conservation, la recherche scientifique et l'utilisation durable des ressources naturelles.",
+
+  "faq_q6": "Pourquoi l'eau d'Arrábida est-elle si transparente ?",
+  "faq_a6": "La clarté de l'eau résulte de plusieurs facteurs : faible teneur en sédiments en suspension, fonds principalement rocheux et bonne qualité environnementale. Le phytoplancton et le zooplancton sont essentiels à la chaîne alimentaire ; lorsque leur abondance augmente, l'eau peut prendre une teinte plus verdâtre sans que cela n'indique une baisse de qualité.",
+
+  "faq_q7": "Qu'est-ce que le Parque Marino Professor Luiz Saldanha ?",
+  "faq_a7": "Le Parque Marino Professor Luiz Saldanha est l'aire marine protégée du Parque Natural da Arrábida. Il s'étend approximativement de la plage de Figueirinha (Setúbal) à la plage da Foz (Sesimbra), protégeant environ 53 km² d'écosystèmes marins. Le parc comporte différentes zones de protection pour concilier conservation et activités humaines durables.",
+
+  "faq_q8": "Pourquoi les herbiers marins ont-ils disparu ?",
+  "faq_a8": "Les herbiers marins, constitués de plantes comme Zostera noltei, jouent un rôle essentiel dans la production d'oxygène, la capture du carbone et comme habitat pour de nombreuses espèces. Ces herbiers ont considérablement décliné au cours des dernières décennies en raison de la pollution, du développement côtier, de l'ancrage des bateaux et de la dégradation des habitats. Des projets de restauration sont en cours pour rétablir ces herbiers dans l'estuaire du Sado et sur la côte d'Arrábida."
+},
+
+  "species": {
+    "bottlenose": {
+      "name": "Grand dauphin",
+      "subtitle": "Résident de l'estuaire du Sado"
+    },
+    "common": {
+      "name": "Dauphin commun",
+      "subtitle": "Espèce fréquemment observée"
+    },
+    "striped": {
+      "name": "Dauphin listé",
+      "subtitle": "Espèce océanique très active"
+    },
+    "orca": {
+      "name": "Orque",
+      "subtitle": "Visiteur occasionnel de la côte portugaise"
+    }
+   },
+  "speciesDetail": {
+    "description": "Description",
+    "length": "Longueur",
+    "weight": "Poids",
+    "diet": "Alimentation",
+    "lifespan": "Longévité",
+    "status": "Statut de conservation",
+    "curiosity": "Curiosité",
+    "whereToSee": "Où l'observer",
+    "back": "← Retour aux Cétacés",
+    "backBirds": "← Retour aux Oiseaux marins"
+}
+,
+"placeDetail": {
+  "description": "Description",
+  "whatToSee": "À voir",
+  "curiosity": "Le saviez-vous ?",
+  "back": "← Retour à Arrábida"
+},
+"arrabidaSpecies": {
+  "lagosteiros": {
+    "name": "Grotte de Lagosteiros",
+    "subtitle": "Formation côtière d'Arrábida",
+    "description": "Grotte marine façonnée par l'érosion marine sur des milliers d'années.",
+    "whereToSee": "Formations rocheuses et entrée maritime de la grotte",
+    "curiosity": "Zone historiquement utilisée par des pêcheurs locaux."
+  },
+  "biblioteca": {
+    "name": "Bibliothèque Naturelle",
+    "subtitle": "Géologie d'Arrábida",
+    "description": "Zone d'un grand intérêt géologique où l'on observe les couches rocheuses et l'évolution tectonique.",
+    "whereToSee": "Strates rocheuses et structures tectoniques",
+    "curiosity": "Permet de comprendre l'histoire géologique de la Serra, vieille de plus de 150 millions d'années."
+  },
+  "alpertuche": {
+    "name": "Plage d'Alpertuche",
+    "subtitle": "Plage sauvage d'Arrábida",
+    "description": "Petite anse aux eaux calmes et transparentes. L'accès se fait par un sentier ou par la mer, et c'est un lieu apprécié pour le kayak et le paddle.",
+    "whereToSee": "Plage de galets et de sable, eaux transparentes, végétation méditerranéenne et falaises calcaires.",
+    "curiosity": "En raison de son isolement relatif, elle conserve une atmosphère tranquille la majeure partie de l'année."
+  },
+  "convento": {
+    "name": "Couvent d'Arrábida",
+    "subtitle": "Refuge franciscain entre la Serra et la mer",
+    "description": "Fondé en 1542 par Frei Martinho de Santa Maria, le couvent a accueilli pendant des siècles des frères franciscains en quête de prière et de retraite en pleine nature.",
+    "whereToSee": "Couvent historique, jardins, belvédères et les sept chapelles réparties sur le flanc.",
+    "curiosity": "Les sept chapelles représentent des moments de la Passion du Christ et servaient de parcours de méditation pour les frères."
+  },
+  "santa_margarida": {
+    "name": "Lapa de Santa Margarida",
+    "subtitle": "Chapelle cachée dans la roche",
+    "description": "Petite chapelle située à l'intérieur d'une grotte côtière avec vue sur la mer. C'est un des lieux les plus symboliques d'Arrábida.",
+    "whereToSee": "Chapelle creusée dans la roche et entrée maritime",
+    "curiosity": "Selon la tradition, une image de Santa Margarida aurait été trouvée ici par des pêcheurs, donnant naissance au culte."
+  },
+  "portinho": {
+    "name": "Portinho da Arrábida et plage du Creiro",
+    "subtitle": "La carte postale la plus célèbre d'Arrábida",
+    "description": "Le Portinho da Arrábida est l'un des lieux les plus emblématiques du Portugal, connu pour ses eaux calmes et transparentes et le paysage où la Serra rencontre la mer.",
+    "whereToSee": "Plage du Creiro, eaux turquoise, anciennes ruines romaines et vue sur la Pedra da Anicha.",
+    "curiosity": "La qualité de l'eau et la richesse marine font de cette zone l'un des meilleurs endroits du Portugal pour faire du snorkeling."
+  }
+},
+"birdsSpecies": {
+  "gannet": {
+    "name": "Fou de Bassan",
+    "subtitle": "L'oiseau marin le plus grand que l'on observe sur la côte portugaise"
+  },
+  "cory": {
+    "name": "Puffin cendré",
+    "subtitle": "Oiseau océanique très commun au large de la côte portugaise"
+  },
+  "yellowlegged": {
+    "name": "Goéland leucophée",
+    "subtitle": "Le goéland le plus commun le long de la côte d'Arrábida"
+  },
+  "shag": {
+    "name": "Cormoran huppé",
+    "subtitle": "Excellent plongeur côtier"
+  },
+  "pallidswift": {
+    "name": "Martinet pâle",
+    "subtitle": "Spécialiste des vols rapides le long des falaises"
+  },
+  "peregrine": {
+    "name": "Faucon pèlerin",
+    "subtitle": "L'animal le plus rapide de la planète"
+  }
+}
+}

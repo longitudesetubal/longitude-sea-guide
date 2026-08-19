@@ -1,0 +1,62 @@
+[
+  {
+    "id": "bottlenose",
+    "name": "Großer Tümmler",
+    "scientificName": "Tursiops truncatus",
+    "subtitle": "Ansässig im Sado-Ästuar",
+    "image": "images/cetaceans/bottlenose.jpg",
+    "description": "Der Große Tümmler ist die charakteristische Art des Sado-Ästuars. Die dort ansässige Population ist eine der wenigen estuarinen Gemeinschaften Europas und ein wichtiges Naturzeichen der Region Setúbal.",
+    "length": "2,5–4 m",
+    "weight": "200–650 kg",
+    "diet": "Fische, Tintenfische und Kalamare",
+    "lifespan": "40–50 Jahre",
+    "status": "Nicht gefährdet (IUCN)",
+    "whereToSee": "Im Sado-Ästuar das ganze Jahr über. Auch bei Ausfahrten zum Ozean zu beobachten.",
+    "curiosity": "Wie ein Fingerabdruck trägt jede Rückenflosse individuelle Narben und Einschnitte, mit denen einzelne Tiere über die Zeit identifiziert werden können."
+  },
+  {
+    "id": "common",
+    "name": "Gewöhnlicher Delfin",
+    "scientificName": "Delphinus delphis",
+    "subtitle": "Häufig beobachtete Art",
+    "image": "images/cetaceans/common.jpg",
+    "description": "Dies ist die zweithäufigste Art, die während unserer Touren beobachtet wird. Sie lebt in großen Gruppen und ist bekannt für ihre Schnelligkeit, Energie und häufigen Sprünge neben Booten.",
+    "length": "1,9–2,5 m",
+    "weight": "70–135 kg",
+    "diet": "Fische, Tintenfische und kleine Kopffüßer",
+    "lifespan": "25–35 Jahre",
+    "status": "Nicht gefährdet (IUCN)",
+    "whereToSee": "Häufiger auf dem offenen Meer. Regelmäßig bei Ausfahrten auf dem Atlantik zu sehen.",
+    "curiosity": "Kann Geschwindigkeiten über 50 km/h erreichen und ist eine der agilsten Arten im Ozean. Wenn sie entspannt sind, nähern sie sich oft dem Bug, um die vom Boot erzeugte Welle zu nutzen."
+  },
+  {
+    "id": "striped",
+    "name": "Streifendelfin",
+    "scientificName": "Stenella coeruleoalba",
+    "subtitle": "Sehr aktive ozeanische Art",
+    "image": "images/cetaceans/striped.jpg",
+    "description": "Der Streifendelfin ist eine typischerweise ozeanische Art, die in tiefen Gewässern lebt. Er ist sehr aktiv, bewegt sich schnell und führt oft spektakuläre Sprünge an der Oberfläche aus.",
+    "length": "2,0–2,6 m",
+    "weight": "90–150 kg",
+    "diet": "Fische, Tintenfische und Krebstiere",
+    "lifespan": "35–45 Jahre",
+    "status": "Nicht gefährdet (IUCN)",
+    "whereToSee": "Ozeanische Art. Taucht gelegentlich auf, wenn das Meer ruhig ist und das Boot weiter draußen fährt.",
+    "curiosity": "Seinen Namen verdankt er den dunklen Bändern, die sich von den Augen zu den Flossen entlang der Seiten ziehen."
+  },
+  {
+  "id": "orca",
+  "name": "Schwertwal",
+  "scientificName": "Orcinus orca",
+  "subtitle": "Gelegentlicher Besucher der portugiesischen Küste",
+  "image": "images/cetaceans/orca.jpg",
+  "description": "Obwohl an der portugiesischen Küste selten, kann der Schwertwal während der Wanderung des Blauflossen-Thuns beobachtet werden. Die Individuen, die die iberische Halbinsel passieren, gehören zur iberischen Orca-Population, die für ihre Spezialisierung auf diese Beute bekannt ist.",
+  "length": "5,5–9 m",
+  "weight": "3–6 Tonnen",
+  "diet": "Vorwiegend Blauflossen-Thun, aber auch andere Fische und Kopffüßer",
+  "lifespan": "50–80 Jahre",
+  "status": "Stark gefährdet (Population der iberischen Orcas)",
+  "whereToSee": "Sehr seltene Beobachtungen. Kann beim Durchzug von Blauflossen-Thun-Schwärmen vor der portugiesischen Küste auftauchen.",
+  "curiosity": "Beobachtungen von Orcas an der portugiesischen Küste stehen oft im Zusammenhang mit der Wanderung des Blauflossen-Thuns, ihrer bevorzugten Beute in der iberischen Halbinsel."
+}
+]

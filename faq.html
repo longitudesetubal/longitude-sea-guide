@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Longitude Sea Guide</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <a href="index.html">
+            <img src="images/logo.png" alt="Longitude">
+        </a>
+
+        <h1 id="site-title">Longitude Sea Guide</h1>
+        <p id="tagline">Descobre a vida marinha e a costa da Arrábida</p>
+
+        <section class="language-selector">
+            <label for="language">🌍 Language</label>
+            <select id="language">
+                <option value="pt">Português</option>
+                <option value="en">English</option>
+                <option value="es">Español</option>
+                <option value="fr">Français</option>
+                <option value="de">Deutsch</option>
+                <option value="it">Italiano</option>
+            </select>
+        </section>
+    </header>
+
+    <main class="species-detail-page">
+        <div class="page-nav">
+            <a href="index.html" class="back-link">← Back</a>
+        </div>
+
+        <section class="page-heading" aria-labelledby="page-title">
+            <h2 id="page-title">FAQ</h2>
+            <p id="page-description">Perguntas frequentes respondidas.</p>
+        </section>
+
+        <section id="faq-accordion" class="species-grid" aria-label="Perguntas frequentes">
+            <div class="species-card faq-item">
+                <button class="faq-question" id="faq_q1" type="button" aria-expanded="false" aria-controls="faq_a1">
+                    <span id="faq_q1_text">Pergunta 1</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer" id="faq_a1" role="region" aria-labelledby="faq_q1" hidden>
+                    <p id="faq_a1_text">Resposta 1</p>
+                </div>
+            </div>
+
+            <div class="species-card faq-item">
+                <button class="faq-question" id="faq_q2" type="button" aria-expanded="false" aria-controls="faq_a2">
+                    <span id="faq_q2_text">Pergunta 2</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer" id="faq_a2" role="region" aria-labelledby="faq_q2" hidden>
+                    <p id="faq_a2_text">Resposta 2</p>
+                </div>
+            </div>
+
+            <div class="species-card faq-item">
+                <button class="faq-question" id="faq_q3" type="button" aria-expanded="false" aria-controls="faq_a3">
+                    <span id="faq_q3_text">Pergunta 3</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer" id="faq_a3" role="region" aria-labelledby="faq_q3" hidden>
+                    <p id="faq_a3_text">Resposta 3</p>
+                </div>
+            </div>
+
+            <div class="species-card faq-item">
+                <button class="faq-question" id="faq_q4" type="button" aria-expanded="false" aria-controls="faq_a4">
+                    <span id="faq_q4_text">Pergunta 4</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer" id="faq_a4" role="region" aria-labelledby="faq_q4" hidden>
+                    <p id="faq_a4_text">Resposta 4</p>
+                </div>
+            </div>
+
+            <div class="species-card faq-item">
+                <button class="faq-question" id="faq_q5" type="button" aria-expanded="false" aria-controls="faq_a5">
+                    <span id="faq_q5_text">Pergunta 5</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer" id="faq_a5" role="region" aria-labelledby="faq_q5" hidden>
+                    <p id="faq_a5_text">Resposta 5</p>
+                </div>
+            </div>
+
+            <div class="species-card faq-item">
+                <button class="faq-question" id="faq_q6" type="button" aria-expanded="false" aria-controls="faq_a6">
+                    <span id="faq_q6_text">Pergunta 6</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer" id="faq_a6" role="region" aria-labelledby="faq_q6" hidden>
+                    <p id="faq_a6_text">Resposta 6</p>
+                </div>
+            </div>
+
+            <div class="species-card faq-item">
+                <button class="faq-question" id="faq_q7" type="button" aria-expanded="false" aria-controls="faq_a7">
+                    <span id="faq_q7_text">Pergunta 7</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer" id="faq_a7" role="region" aria-labelledby="faq_q7" hidden>
+                    <p id="faq_a7_text">Resposta 7</p>
+                </div>
+            </div>
+
+            <div class="species-card faq-item">
+                <button class="faq-question" id="faq_q8" type="button" aria-expanded="false" aria-controls="faq_a8">
+                    <span id="faq_q8_text">Pergunta 8</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer" id="faq_a8" role="region" aria-labelledby="faq_q8" hidden>
+                    <p id="faq_a8_text">Resposta 8</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

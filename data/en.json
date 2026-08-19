@@ -1,0 +1,157 @@
+{
+  "siteTitle": "Longitude Sea Guide",
+  "tagline": "Discover the wildlife and coastline of Arrábida",
+
+  "cetaceans": {
+    "title": "🐬 Cetaceans",
+    "description": "Learn about the species you may encounter during the tour."
+  },
+
+  "birds": {
+    "title": "🦅 Seabirds",
+    "description": "Discover the most iconic birds of the Arrábida coast."
+  },
+
+  "arrabida": {
+    "title": "🏞 Arrábida",
+    "description": "Explore its history, geology and remarkable places."
+  },
+
+  "faq": {
+  "title": "❓ FAQ",
+  "description": "Discover some fascinating facts about dolphins, the Arrábida Mountain Range and the Professor Luiz Saldanha Marine Park.",
+
+  "faq_q1": "How do dolphins sleep?",
+  "faq_a1": "Dolphins sleep with only one half of their brain at a time, a process known as unihemispheric sleep. While one hemisphere rests, the other remains awake to control breathing, stay alert and ensure the safety of the group.",
+
+  "faq_q2": "Can I swim with wild dolphins?",
+  "faq_a2": "No. In Portugal, it is illegal to swim or interact with wild dolphins. These regulations protect the animals from disturbance, reduce stress and allow them to maintain their natural behaviour.",
+
+  "faq_q3": "Why do dolphins swim alongside boats?",
+  "faq_a3": "Many dolphin species ride the bow wave created by boats, allowing them to travel while using less energy. They are also naturally curious animals and may approach vessels simply to investigate their surroundings.",
+
+  "faq_q4": "How old is the Arrábida Mountain Range?",
+  "faq_a4": "The geological formation of the Arrábida Mountain Range began around 150 million years ago during the Jurassic period. The movement of tectonic plates shaped the landscape that is now one of Portugal's most remarkable natural landmarks.",
+
+  "faq_q5": "Why is Arrábida part of a UNESCO Biosphere Reserve?",
+  "faq_a5": "Arrábida forms part of the UNESCO Biosphere Reserve because of its exceptional diversity of habitats, species and landscapes. This recognition promotes nature conservation, scientific research and the sustainable use of natural resources.",
+
+  "faq_q6": "Why is the water in Arrábida so clear?",
+  "faq_a6": "The exceptional clarity of Arrábida's waters is the result of several factors, including low levels of suspended sediments, predominantly rocky seabeds and excellent environmental quality. Phytoplankton (microscopic algae) and zooplankton (tiny drifting animals) are essential to the marine food web. During periods when plankton abundance increases, the water may appear slightly greener, although this does not indicate poorer water quality.",
+
+  "faq_q7": "What is the Professor Luiz Saldanha Marine Park?",
+  "faq_a7": "The Professor Luiz Saldanha Marine Park is the marine protected area within the Arrábida Natural Park. It extends roughly from Figueirinha Beach in Setúbal to Foz Beach in Sesimbra, protecting around 53 km² of marine ecosystems. The park is divided into different protection zones to balance biodiversity conservation with sustainable human activities.",
+
+  "faq_q8": "Why have the seagrass meadows disappeared?",
+  "faq_a8": "Seagrass meadows, formed by plants such as Zostera noltei, play a vital role in producing oxygen, capturing carbon and providing habitat for countless marine species. Over recent decades they have declined due to pollution, coastal development, boat anchoring and habitat degradation. Today, several ecological restoration projects are underway to restore these valuable habitats in the Sado Estuary and along the Arrábida coast."
+},
+
+  "species": {
+    "bottlenose": {
+      "name": "Bottlenose dolphin",
+      "subtitle": "Resident of the Sado Estuary"
+    },
+    "common": {
+      "name": "Common dolphin",
+      "subtitle": "Frequently observed species"
+    },
+    "striped": {
+      "name": "Striped dolphin",
+      "subtitle": "A very active oceanic species"
+    },
+    "orca": {
+      "name": "Orca",
+      "subtitle": "An occasional visitor to the Portuguese coast"
+    }
+   },
+  "speciesDetail": {
+    "description": "Description",
+    "length": "Length",
+    "weight": "Weight",
+    "diet": "Diet",
+    "lifespan": "Lifespan",
+    "status": "Conservation status",
+    "curiosity": "Curiosity",
+    "whereToSee": "Where you may see it",
+    "back": "← Back to Cetaceans",
+    "backBirds": "← Back to Seabirds"
+}
+,
+"placeDetail": {
+  "description": "Description",
+  "whatToSee": "What to observe",
+  "curiosity": "Did you know?",
+  "back": "← Back to Arrábida"
+}
+,
+"arrabidaSpecies": {
+  "lagosteiros": {
+    "name": "Lagosteiros Cave",
+    "subtitle": "Coastal geological formation",
+    "description": "Sea cave shaped by marine erosion over thousands of years.",
+    "whereToSee": "Rock formations and sea entrance",
+    "curiosity": "Historically used by local fishermen."
+  },
+  "biblioteca": {
+    "name": "Natural Rock Library",
+    "subtitle": "Geology of Arrábida",
+    "description": "Geological area showcasing rock layers and tectonic evolution.",
+    "whereToSee": "Rock strata and tectonic structures",
+    "curiosity": "Reveals formation history of over 150 million years."
+  },
+  "alpertuche": {
+    "name": "Alpertuche Beach",
+    "subtitle": "Hidden wild beach",
+    "description": "Secluded beach surrounded by cliffs.",
+    "whereToSee": "Cliffs, turquoise water, hidden cove",
+    "curiosity": "Accessible by hiking trail or kayak/paddle."
+  },
+  "convento": {
+    "name": "Arrábida Monastery",
+    "subtitle": "Historical site",
+    "description": "16th-century monastery built by Franciscan monks.",
+    "whereToSee": "Chapels and surrounding nature",
+    "curiosity": "Contains 7 chapels symbolizing monastic life."
+  },
+  "santa_margarida": {
+    "name": "Santa Margarida Cave Chapel",
+    "subtitle": "Hidden coastal chapel",
+    "description": "Chapel built inside a sea cave.",
+    "whereToSee": "Rock chapel interior and sea entrance",
+    "curiosity": "Highly respected cultural site in Setúbal."
+  },
+  "portinho": {
+    "name": "Portinho da Arrábida",
+    "subtitle": "Iconic beach",
+    "description": "One of the most famous beaches in Arrábida.",
+    "whereToSee": "Creiro beach and crystal waters",
+    "curiosity": "Protected natural marine area."
+  }
+},
+"birdsSpecies": {
+  "gannet": {
+    "name": "Northern Gannet",
+    "subtitle": "The largest seabird commonly seen off the Portuguese coast"
+  },
+  "cory": {
+    "name": "Cory's Shearwater",
+    "subtitle": "A common oceanic seabird off the Portuguese coast"
+  },
+  "yellowlegged": {
+    "name": "Yellow-legged Gull",
+    "subtitle": "The most common gull along the Arrábida coast"
+  },
+  "shag": {
+    "name": "European Shag",
+    "subtitle": "An excellent coastal diver"
+  },
+  "pallidswift": {
+    "name": "Pallid Swift",
+    "subtitle": "Master of fast cliffside flight"
+  },
+  "peregrine": {
+    "name": "Peregrine Falcon",
+    "subtitle": "The fastest animal on Earth"
+  }
+}
+}

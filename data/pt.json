@@ -1,0 +1,155 @@
+{
+  "siteTitle": "Longitude Sea Guide",
+  "tagline": "Descobre a vida marinha e a costa da Arrábida",
+
+  "cetaceans": {
+    "title": "🐬 Cetáceos",
+    "description": "Conhece as espécies que podes observar durante a tour."
+  },
+
+  "birds": {
+    "title": "🦅 Aves Marinhas",
+    "description": "Descobre as aves mais emblemáticas da costa."
+  },
+
+  "arrabida": {
+    "title": "🏞 Arrábida",
+    "description": "Explora a história, geologia e pontos de interesse."
+  },
+
+  "faq": {
+  "title": "❓ FAQ",
+  "description": "Descobre algumas curiosidades sobre os golfinhos, a Serra da Arrábida e o Parque Marinho Professor Luiz Saldanha.",
+
+  "faq_q1": "Como é que os golfinhos dormem?",
+  "faq_a1": "Os golfinhos dormem apenas com metade do cérebro de cada vez, num processo conhecido como sono uni-hemisférico. Enquanto uma metade descansa, a outra mantém-se desperta para controlar a respiração, vigiar o ambiente e garantir a segurança do grupo.",
+
+  "faq_q2": "Posso nadar com golfinhos selvagens?",
+  "faq_a2": "Não. Em Portugal é proibido nadar ou interagir com golfinhos selvagens. Esta legislação protege os animais de perturbações, reduz o stress e permite que mantenham os seus comportamentos naturais.",
+
+  "faq_q3": "Porque é que os golfinhos acompanham os barcos?",
+  "faq_a3": "Muitas espécies aproveitam a onda de proa criada pela embarcação para se deslocarem com menor esforço. Além disso, os golfinhos são animais muito curiosos e, por vezes, aproximam-se simplesmente para explorar o ambiente à sua volta.",
+
+  "faq_q4": "Quantos anos tem a Serra da Arrábida?",
+  "faq_a4": "A formação geológica da Serra da Arrábida iniciou-se há cerca de 150 milhões de anos, durante o Jurássico. A ação das placas tectónicas originou a cadeia montanhosa que hoje constitui uma das paisagens naturais mais emblemáticas de Portugal.",
+
+  "faq_q5": "Porque é que a Arrábida faz parte da Reserva da Biosfera da UNESCO?",
+  "faq_a5": "A Arrábida integra a Reserva da Biosfera da UNESCO devido à extraordinária diversidade de habitats, espécies e paisagens. Este reconhecimento promove a conservação da natureza, a investigação científica e a utilização sustentável dos recursos naturais.",
+
+  "faq_q6": "Porque é que a água da Arrábida é tão transparente?",
+  "faq_a6": "A transparência da água resulta da combinação de vários fatores, como a reduzida quantidade de sedimentos em suspensão, os fundos maioritariamente rochosos e a boa qualidade ambiental. O fitoplâncton (microalgas) e o zooplâncton (pequenos organismos marinhos) são essenciais para a cadeia alimentar. Quando a sua abundância aumenta, a água pode adquirir uma tonalidade mais esverdeada, sem que isso signifique perda de qualidade.",
+
+  "faq_q7": "O que é o Parque Marinho Professor Luiz Saldanha?",
+  "faq_a7": "O Parque Marinho Professor Luiz Saldanha é a área marinha protegida do Parque Natural da Arrábida. Estende-se aproximadamente entre a Praia da Figueirinha, em Setúbal, e a Praia da Foz, em Sesimbra, protegendo cerca de 53 km² de ecossistemas marinhos. A área encontra-se dividida em diferentes níveis de proteção para conciliar a conservação da biodiversidade com atividades humanas sustentáveis.",
+
+  "faq_q8": "Porque desapareceram as pradarias marinhas?",
+  "faq_a8": "As pradarias marinhas, compostas por plantas como a Zostera noltei, desempenham um papel fundamental na produção de oxigénio, na captura de carbono e como habitat para inúmeras espécies. Ao longo das últimas décadas sofreram um forte declínio devido à poluição, alterações da linha de costa, fundeamento de embarcações e degradação dos habitats. Atualmente estão em curso vários projetos de restauro ecológico para recuperar estas pradarias no Estuário do Sado e na costa da Arrábida."
+},
+  "species": {
+    "bottlenose": {
+      "name": "Roaz-corvineiro",
+      "subtitle": "Residente do Estuário do Sado"
+    },
+    "common": {
+      "name": "Golfinho-comum",
+      "subtitle": "Espécie frequentemente observada"
+    },
+    "striped": {
+      "name": "Golfinho-riscado",
+      "subtitle": "Espécie oceânica muito ativa"
+    },
+    "orca": {
+      "name": "Orca",
+      "subtitle": "Visitante ocasional da costa portuguesa"
+    }
+  },
+ "speciesDetail": {
+  "description": "Descrição",
+  "length": "Comprimento",
+  "weight": "Peso",
+  "diet": "Alimentação",
+  "lifespan": "Longevidade",
+  "status": "Estado de conservação",
+  "curiosity": "Curiosidade",
+  "whereToSee": "Onde observar",
+  "back": "← Voltar aos Cetáceos",
+  "backBirds": "← Voltar às Aves Marinhas"
+},
+
+"placeDetail": {
+  "description": "Descrição",
+  "whatToSee": "O que observar",
+  "curiosity": "Curiosidade",
+  "back": "← Voltar à Arrábida"
+},
+"arrabidaSpecies": {
+  "lagosteiros": {
+    "name": "Gruta dos Lagosteiros",
+    "subtitle": "Formação costeira da Arrábida",
+    "description": "Gruta costeira de grande interesse geológico, associada à erosão marinha ao longo de milhares de anos.",
+    "whereToSee": "Formações rochosas e entrada marítima da gruta",
+    "curiosity": "Zona usada historicamente por pescadores locais."
+  },
+  "biblioteca": {
+    "name": "Biblioteca Natural",
+    "subtitle": "Geologia da Serra da Arrábida",
+    "description": "Zona de forte interesse geológico onde é possível observar a evolução das rochas da Arrábida.",
+    "whereToSee": "Camadas de rochas e estruturas tectónicas",
+    "curiosity": "Permite compreender a formação da serra há mais de 150 milhões de anos."
+  },
+  "alpertuche": {
+    "name": "Praia de Alpertuche",
+    "subtitle": "Praia selvagem da Arrábida",
+    "description": "Pequena praia isolada de difícil acesso, rodeada por falésias impressionantes.",
+    "whereToSee": "Falésias, águas cristalinas e enseada escondida",
+    "curiosity": "Acesso possível por trilho pedestre ou kayak/paddle."
+  },
+  "convento": {
+    "name": "Convento da Arrábida",
+    "subtitle": "História e espiritualidade",
+    "description": "Convento do século XVI fundado por frades franciscanos.",
+    "whereToSee": "Capelas, natureza envolvente e arquitetura histórica",
+    "curiosity": "Existem 7 capelas associadas à vida de recolhimento dos monges."
+  },
+  "santa_margarida": {
+    "name": "Lapa de Santa Margarida",
+    "subtitle": "Capela escondida na rocha",
+    "description": "Pequena capela situada dentro de uma gruta costeira.",
+    "whereToSee": "Capela interior e entrada marítima",
+    "curiosity": "Local de grande respeito cultural para a população de Setúbal."
+  },
+  "portinho": {
+    "name": "Portinho da Arrábida",
+    "subtitle": "Zona balnear icónica",
+    "description": "Uma das praias mais famosas da Arrábida.",
+    "whereToSee": "Praia do Creiro e águas transparentes",
+    "curiosity": "Zona de forte proteção ambiental."
+  }
+},
+"birdsSpecies": {
+  "gannet": {
+    "name": "Alcatraz",
+    "subtitle": "A maior ave marinha observada na costa portuguesa"
+  },
+  "cory": {
+    "name": "Cagarra",
+    "subtitle": "Ave oceânica muito comum ao largo da costa portuguesa"
+  },
+  "yellowlegged": {
+    "name": "Gaivota-de-patas-amarelas",
+    "subtitle": "A gaivota mais comum da costa da Arrábida"
+  },
+  "shag": {
+    "name": "Corvo-marinho-de-crista",
+    "subtitle": "Excelente mergulhador costeiro"
+  },
+  "pallidswift": {
+    "name": "Andorinhão-pálido",
+    "subtitle": "Especialista em voos rápidos junto às arribas"
+  },
+  "peregrine": {
+    "name": "Falcão-peregrino",
+    "subtitle": "O animal mais rápido do planeta"
+  }
+}
+}

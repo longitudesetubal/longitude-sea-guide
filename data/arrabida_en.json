@@ -1,0 +1,92 @@
+[
+  {
+    "id": "lagosteiros",
+    "name": "Lagosteiros Cave",
+    "subtitle": "One of Arrábida's most remarkable sea caves",
+    "image": "images/arrabida/lagosteiros.jpg",
+    "description": "Carved by the sea over thousands of years, Lagosteiros Cave is one of the most impressive natural formations along the Arrábida coastline. Its crystal-clear waters and limestone walls make it one of the highlights of the tour.",
+    "whatToSee": "Sea cave, crystal-clear waters, limestone cliffs and exceptional water clarity.",
+    "curiosity": "Its name comes from the large number of spiny lobsters that once sheltered among the rocky crevices."
+  },
+  {
+    "id": "biblioteca",
+    "name": "The Library",
+    "subtitle": "Arrábida's most iconic geological formation",
+    "image": "images/arrabida/biblioteca.jpg",
+    "description": "The Library is an extraordinary sequence of vertical limestone layers formed during the creation of the Arrábida mountain range. The rock strata resemble books lined up on a shelf, giving this landmark its popular name.",
+    "whatToSee": "Vertical limestone strata, geological folds and one of the most photographed locations along the coast.",
+    "curiosity": "These rock formations helped geologists understand the geological history of the Arrábida Mountains, which began around 150 million years ago and were later shaped by tectonic movements."
+  },
+  {
+    "id": "alpertuche",
+    "name": "Alpertuche Beach",
+    "subtitle": "A secluded beach between the mountains and the sea",
+    "image": "images/arrabida/alpertuche.jpg",
+    "description": "Alpertuche Beach is a small hidden cove with calm, crystal-clear waters. It can be reached on foot via a trail or by sea, making it a favourite destination for kayaking and paddleboarding.",
+    "whatToSee": "Pebble and sandy beach, transparent waters, Mediterranean vegetation and limestone cliffs.",
+    "curiosity": "Thanks to its secluded location, it remains peaceful and unspoilt for most of the year."
+  },
+  {
+    "id": "convento",
+    "name": "Arrábida Convent",
+    "subtitle": "A Franciscan retreat overlooking the Atlantic",
+    "image": "images/arrabida/convento.jpg",
+    "description": "Founded in 1542 by Frei Martinho de Santa Maria, the Arrábida Convent became home to Franciscan monks seeking a life of silence, prayer and simplicity surrounded by nature.",
+    "whatToSee": "Historic convent, gardens, viewpoints and the seven chapels scattered along the hillside.",
+    "curiosity": "The seven chapels represent different moments of Christ's Passion and were used by the monks for meditation."
+  },
+  {
+    "id": "lapa",
+    "name": "Santa Margarida Cave",
+    "subtitle": "A chapel hidden inside a sea cave",
+    "image": "images/arrabida/lapa.jpg",
+    "description": "Santa Margarida Cave houses a small chapel built inside a natural cave overlooking the Atlantic Ocean. It remains one of Arrábida's most symbolic and respected places.",
+    "whatToSee": "Chapel carved into the rock, natural cave and breathtaking ocean views.",
+    "curiosity": "According to local tradition, fishermen discovered an image of Saint Margaret inside the cave, giving rise to the devotion associated with this place."
+  },
+  {
+    "id": "forte",
+    "name": "Fort of Santa Maria",
+    "subtitle": "A coastal fortress turned oceanographic museum",
+    "image": "images/arrabida/forte.JPG",
+    "description": "Built in the 17th century to protect the coast from pirate attacks, the Fort of Santa Maria is now home to the Oceanographic Museum, dedicated to the marine heritage of Arrábida.",
+    "whatToSee": "Historic fortress, Oceanographic Museum and panoramic views over Portinho da Arrábida.",
+    "curiosity": "Its strategic location allowed defenders to monitor the entire bay entrance."
+  },
+  {
+    "id": "portinho",
+    "name": "Portinho da Arrábida & Creiro Beach",
+    "subtitle": "One of Portugal's most iconic coastal landscapes",
+    "image": "images/arrabida/portinho.jpg",
+    "description": "Portinho da Arrábida is famous for its turquoise waters, sheltered bay and spectacular scenery where the mountains meet the Atlantic Ocean.",
+    "whatToSee": "Creiro Beach, turquoise waters, Roman fish-salting ruins and views of Pedra da Anicha.",
+    "curiosity": "Its exceptional water quality and rich marine life make it one of Portugal's best snorkeling destinations."
+  },
+  {
+    "id": "anicha",
+    "name": "Pedra da Anicha",
+    "subtitle": "A protected marine natural monument",
+    "image": "images/arrabida/anicha.jpg",
+    "description": "Pedra da Anicha is a small limestone islet located just off Portinho da Arrábida. It lies within the fully protected area of the Professor Luiz Saldanha Marine Park and provides shelter for a great diversity of marine species.",
+    "whatToSee": "Limestone islet, crystal-clear waters and abundant marine biodiversity.",
+    "curiosity": "Studies of its rock formations were fundamental in understanding the geological history of the Arrábida Mountains."
+  },
+  {
+    "id": "outao",
+    "name": "Outão Hospital",
+    "subtitle": "From royal residence to hospital",
+    "image": "images/arrabida/outao.jpg",
+    "description": "The Outão building has served several purposes throughout history. Once used by the Portuguese royal court, it was later converted into a hospital while preserving its privileged location overlooking the Sado Estuary.",
+    "whatToSee": "Historic building, gardens and panoramic views over the estuary.",
+    "curiosity": "The site has welcomed members of the Portuguese royal family during their stays in the region."
+  },
+  {
+    "id": "comenda",
+    "name": "Comenda Palace",
+    "subtitle": "One of Portugal's most exclusive historic estates",
+    "image": "images/arrabida/comenda.jpg",
+    "description": "Comenda Palace has a long history linked to the Portuguese nobility. Over the centuries it has welcomed distinguished guests and remains one of the most remarkable private estates along the Arrábida coast.",
+    "whatToSee": "Historic palace, gardens, private pier and magnificent views over the Sado Estuary.",
+    "curiosity": "Among its most famous visitors were President John F. Kennedy and First Lady Jacqueline Kennedy during their official visit to Portugal in 1963."
+  }
+]

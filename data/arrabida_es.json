@@ -1,0 +1,92 @@
+[ 
+  {
+    "id": "lagosteiros",
+    "name": "Cueva de Lagosteiros",
+    "subtitle": "Una de las cuevas marinas más emblemáticas de Arrábida",
+    "image": "images/arrabida/lagosteiros.jpg",
+    "description": "Tallada por la acción del mar a lo largo de miles de años, la Cueva de Lagosteiros es una de las formaciones naturales más impresionantes de la costa de Arrábida. Sus aguas cristalinas y sus paredes calcáreas convierten este lugar en uno de los puntos destacados de la navegación.",
+    "whatToSee": "Cueva marina, aguas cristalinas, acantilados calcáreos y excelente transparencia del agua.",
+    "curiosity": "El nombre proviene de las numerosas langostas que antiguamente hallaban refugio en las cavidades rocosas de esta cueva."
+  },
+  {
+    "id": "biblioteca",
+    "name": "Biblioteca",
+    "subtitle": "La formación geológica más icónica de Arrábida",
+    "image": "images/arrabida/biblioteca.jpg",
+    "description": "La Biblioteca es una impresionante sucesión de estratos calcáreos verticales que testimonian la intensa deformación de la Sierra de Arrábida durante su formación. Las capas de roca recuerdan a libros alineados en una estantería, de ahí su nombre.",
+    "whatToSee": "Estratos calcáreos verticales, pliegues geológicos y una de las formaciones más fotografiadas de la costa.",
+    "curiosity": "Estas rocas ayudaron a los geólogos a comprender la historia de la formación de la Sierra de Arrábida, iniciada hace unos 150 millones de años y posteriormente deformada por el movimiento de las placas tectónicas."
+  },
+  {
+    "id": "alpertuche",
+    "name": "Playa de Alpertuche",
+    "subtitle": "Una playa escondida entre la sierra y el mar",
+    "image": "images/arrabida/alpertuche.jpg",
+    "description": "La Playa de Alpertuche es una pequeña cala de aguas serenas y transparentes. El acceso puede hacerse por un sendero o por mar, siendo un lugar muy apreciado para kayak y paddle.",
+    "whatToSee": "Playa de guijarros y arena, aguas transparentes, vegetación mediterránea y acantilados calcáreos.",
+    "curiosity": "Por su relativo aislamiento, mantiene un ambiente tranquilo y bien conservado durante gran parte del año."
+  },
+  {
+    "id": "convento",
+    "name": "Convento de Arrábida",
+    "subtitle": "Un refugio franciscano entre la sierra y el mar",
+    "image": "images/arrabida/convento.jpg",
+    "description": "Fundado en 1542 por Frei Martinho de Santa Maria, el Convento de Arrábida acogió durante siglos a frailes franciscanos que buscaban una vida de oración, silencio y retiro en plena naturaleza.",
+    "whatToSee": "Convento histórico, jardines, miradores y las siete capillas distribuidas a lo largo de la ladera.",
+    "curiosity": "Las siete capillas representan diferentes momentos de la Pasión de Cristo y servían como recorrido de meditación para los frailes."
+  },
+  {
+    "id": "lapa",
+    "name": "Lapa de Santa Margarida",
+    "subtitle": "Una capilla construida en el interior de una cueva",
+    "image": "images/arrabida/lapa.jpg",
+    "description": "La Lapa de Santa Margarida es una pequeña capilla situada dentro de una cueva natural con vistas al mar. Es uno de los lugares más simbólicos de Arrábida y sigue siendo un espacio de devoción para muchos habitantes de la región.",
+    "whatToSee": "Capilla excavada en la roca, cueva natural y una vista privilegiada sobre el Atlántico.",
+    "curiosity": "Según la tradición local, una imagen de Santa Margarita fue encontrada aquí por pescadores, dando origen al culto de la santa."
+  },
+  {
+    "id": "forte",
+    "name": "Fuerte de Santa María de Arrábida",
+    "subtitle": "Fortificación costera convertida en museo",
+    "image": "images/arrabida/forte.JPG",
+    "description": "Construido en el siglo XVII para defender la costa de ataques de piratas y corsarios, el Fuerte de Santa María alberga actualmente el Museo Oceanográfico, dedicado al patrimonio marino de Arrábida.",
+    "whatToSee": "Fortificación histórica, Museo Oceanográfico y vistas panorámicas sobre el Portinho da Arrábida.",
+    "curiosity": "Su ubicación estratégica permitía controlar toda la entrada de la ensenada del Portinho."
+  },
+  {
+    "id": "portinho",
+    "name": "Portinho da Arrábida y Playa del Creiro",
+    "subtitle": "La postal más famosa de Arrábida",
+    "image": "images/arrabida/portinho.jpg",
+    "description": "El Portinho da Arrábida es uno de los lugares más emblemáticos de Portugal, conocido por sus aguas calmadas y transparentes y por el paisaje único donde la sierra se encuentra con el mar.",
+    "whatToSee": "Playa del Creiro, aguas azul turquesa, antiguas ruinas romanas y vistas a la Pedra da Anicha.",
+    "curiosity": "La calidad del agua y la riqueza marina hacen de esta zona uno de los mejores lugares de Portugal para hacer snorkel."
+  },
+  {
+    "id": "anicha",
+    "name": "Pedra da Anicha",
+    "subtitle": "Monumento Natural Marino",
+    "image": "images/arrabida/anicha.jpg",
+    "description": "La Pedra da Anicha es un pequeño islote calcáreo situado frente al Portinho da Arrábida. Forma parte de la zona de protección total del Parque Marino Professor Luiz Saldanha y funciona como refugio para numerosas especies marinas.",
+    "whatToSee": "Pequeño islote calcáreo, aguas cristalinas y elevada biodiversidad marina.",
+    "curiosity": "El estudio de sus rocas fue fundamental para comprender la historia geológica de la Sierra de Arrábida, estimada en unos 150 millones de años."
+  },
+  {
+    "id": "outao",
+    "name": "Hospital do Outão",
+    "subtitle": "De residencia real a hospital",
+    "image": "images/arrabida/outao.jpg",
+    "description": "El edificio del Outão ha tenido diferentes usos a lo largo de la historia. Fue residencia de la corte portuguesa antes de adaptarse a funciones hospitalarias, manteniendo hasta hoy una posición privilegiada sobre el estuario del Sado.",
+    "whatToSee": "Edificio histórico, jardines y una vista panorámica sobre el estuario.",
+    "curiosity": "La reina María I utilizó el Outão como residencia temporal durante sus estancias en la región."
+  },
+  {
+    "id": "comenda",
+    "name": "Palacio de la Comenda",
+    "subtitle": "Una de las propiedades históricas más exclusivas de Portugal",
+    "image": "images/arrabida/comenda.jpg",
+    "description": "El Palacio de la Comenda tiene una larga historia ligada a la nobleza portuguesa. A lo largo de los siglos recibió a numerosas personalidades ilustres y sigue siendo una de las propiedades privadas más emblemáticas de la costa de Arrábida.",
+    "whatToSee": "Palacio histórico, jardines, muelle privado y vistas al estuario del Sado.",
+    "curiosity": "Entre sus visitantes más famosos se cuentan el presidente John F. Kennedy y Jacqueline Kennedy durante su visita oficial a Portugal en 1963."
+  }
+]

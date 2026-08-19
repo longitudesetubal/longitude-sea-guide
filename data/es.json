@@ -1,0 +1,157 @@
+
+{
+	"siteTitle": "Longitude Sea Guide",
+	"tagline": "Descubre la vida marina y la costa de Arrábida",
+
+	"cetaceans": {
+		"title": "🐬 Cetáceos",
+		"description": "Conoce las especies que puedes ver durante la excursión."
+	},
+
+	"birds": {
+		"title": "🦅 Aves marinas",
+		"description": "Descubre las aves más emblemáticas de la costa de Arrábida."
+	},
+
+	"arrabida": {
+		"title": "🏞 Arrábida",
+		"description": "Explora su historia, geología y lugares destacados."
+	},
+
+	"faq": {
+	"title": "❓ FAQ",
+	"description": "Algunas curiosidades sobre los delfines, la Sierra de Arrábida y el Parque Marino Professor Luiz Saldanha.",
+
+	"faq_q1": "¿Cómo duermen los delfines?",
+	"faq_a1": "Los delfines duermen con solo la mitad del cerebro a la vez, un proceso conocido como sueño unihemisférico. Mientras una mitad descansa, la otra permanece despierta para controlar la respiración, vigilar el entorno y garantizar la seguridad del grupo.",
+
+	"faq_q2": "¿Puedo nadar con delfines salvajes?",
+	"faq_a2": "No. En Portugal está prohibido nadar o interactuar con delfines salvajes. Esta normativa protege a los animales de perturbaciones, reduce el estrés y les permite mantener sus comportamientos naturales.",
+
+	"faq_q3": "¿Por qué los delfines nadan junto a los barcos?",
+	"faq_a3": "Muchas especies aprovechan la ola de proa creada por las embarcaciones para desplazarse con menos esfuerzo. Además, los delfines son animales muy curiosos y a veces se acercan simplemente para explorar su entorno.",
+
+	"faq_q4": "¿Cuántos años tiene la Sierra de Arrábida?",
+	"faq_a4": "La formación geológica de la Sierra de Arrábida comenzó hace unos 150 millones de años, durante el Jurásico. El movimiento de las placas tectónicas modeló el paisaje que hoy es uno de los más notables de Portugal.",
+
+	"faq_q5": "¿Por qué Arrábida forma parte de la Reserva de la Biosfera de la UNESCO?",
+	"faq_a5": "Arrábida forma parte de la Reserva de la Biosfera por su excepcional diversidad de hábitats, especies y paisajes. Este reconocimiento impulsa la conservación, la investigación científica y el uso sostenible de los recursos naturales.",
+
+	"faq_q6": "¿Por qué el agua de Arrábida es tan transparente?",
+	"faq_a6": "La transparencia del agua se debe a varios factores, como la baja cantidad de sedimentos en suspensión, los fondos mayoritariamente rocosos y la buena calidad ambiental. El fitoplancton y el zooplancton son esenciales para la cadena alimentaria; cuando aumentan su abundancia, el agua puede adquirir un tono más verdoso sin que ello suponga una pérdida de calidad.",
+
+	"faq_q7": "¿Qué es el Parque Marino Professor Luiz Saldanha?",
+	"faq_a7": "El Parque Marino Professor Luiz Saldanha es el área marina protegida del Parque Natural de Arrábida. Se extiende aproximadamente desde la Playa de Figueirinha (Setúbal) hasta la Playa da Foz (Sesimbra), protegiendo unos 53 km² de ecosistemas marinos. El parque cuenta con distintas zonas de protección para conciliar la conservación con actividades humanas sostenibles.",
+
+	"faq_q8": "¿Por qué han desaparecido las praderas marinas?",
+	"faq_a8": "Las praderas marinas, formadas por plantas como Zostera noltei, desempeñan un papel clave en la producción de oxígeno, la captura de carbono y como hábitat para muchas especies. En las últimas décadas han sufrido un importante declive por contaminación, desarrollo costero, fondeo de embarcaciones y degradación de hábitats. Actualmente existen proyectos de restauración ecológica para recuperar estas praderas en el estuario del Sado y en la costa de Arrábida."
+},
+
+	"species": {
+		"bottlenose": {
+			"name": "Delfín mular",
+			"subtitle": "Residente del estuario del Sado"
+		},
+		"common": {
+			"name": "Delfín común",
+			"subtitle": "Especie observada con frecuencia"
+		},
+		"striped": {
+			"name": "Delfín listado",
+			"subtitle": "Especie oceánica muy activa"
+		},
+		"orca": {
+			"name": "Orca",
+			"subtitle": "Visitante ocasional de la costa portuguesa"
+		}
+	 },
+	"speciesDetail": {
+		"description": "Descripción",
+		"length": "Longitud",
+		"weight": "Peso",
+		"diet": "Alimentación",
+		"lifespan": "Longevidad",
+		"status": "Estado de conservación",
+		"curiosity": "Curiosidad",
+		"whereToSee": "Dónde observarlo",
+		"back": "← Volver a Cetáceos",
+		"backBirds": "← Volver a Aves marinas"
+}
+,
+"placeDetail": {
+	"description": "Descripción",
+	"whatToSee": "Qué observar",
+	"curiosity": "¿Sabías que?",
+	"back": "← Volver a Arrábida"
+},
+"arrabidaSpecies": {
+	"lagosteiros": {
+		"name": "Cueva de Lagosteiros",
+		"subtitle": "Formación costera de Arrábida",
+		"description": "Cueva marina moldeada por la erosión del mar a lo largo de miles de años.",
+		"whereToSee": "Formaciones rocosas y la entrada marítima de la cueva",
+		"curiosity": "Zona utilizada tradicionalmente por pescadores locales."
+	},
+	"biblioteca": {
+		"name": "Biblioteca Natural",
+		"subtitle": "Geología de Arrábida",
+		"description": "Área de gran interés geológico donde se observan las capas rocosas y la evolución tectónica.",
+		"whereToSee": "Estratos rocosos y estructuras tectónicas",
+		"curiosity": "Permite comprender la historia geológica de la sierra, con más de 150 millones de años."
+	},
+	"alpertuche": {
+		"name": "Playa de Alpertuche",
+		"subtitle": "Playa salvaje de Arrábida",
+		"description": "Pequeña cala de aguas tranquilas y transparentes. El acceso puede hacerse por un sendero o por mar, siendo un lugar popular para kayak y paddle.",
+		"whereToSee": "Playa de guijarros y arena, aguas transparentes, vegetación mediterránea y acantilados calcáreos.",
+		"curiosity": "Por su relativo aislamiento, conserva un ambiente tranquilo la mayor parte del año."
+	},
+	"convento": {
+		"name": "Convento de Arrábida",
+		"subtitle": "Refugio franciscano entre la sierra y el mar",
+		"description": "Fundado en 1542 por Frei Martinho de Santa Maria, el convento acogió durante siglos a frailes franciscanos que buscaban oración y retiro en plena naturaleza.",
+		"whereToSee": "Convento histórico, jardines, miradores y las siete capillas distribuidas por la ladera.",
+		"curiosity": "Las siete capillas representan diferentes momentos de la Pasión de Cristo y servían como recorrido de meditación para los frailes."
+	},
+	"santa_margarida": {
+		"name": "Lapa de Santa Margarida",
+		"subtitle": "Capilla escondida en la roca",
+		"description": "Pequeña capilla ubicada dentro de una cueva costera con vistas al mar. Es uno de los lugares más simbólicos de Arrábida.",
+		"whereToSee": "Capilla excavada en la roca y la entrada marítima",
+		"curiosity": "Según la tradición, una imagen de Santa Margarita fue encontrada aquí por pescadores, dando origen al culto."
+	},
+	"portinho": {
+		"name": "Portinho da Arrábida y Playa del Creiro",
+		"subtitle": "La postal más famosa de Arrábida",
+		"description": "El Portinho da Arrábida es uno de los lugares más emblemáticos de Portugal, conocido por sus aguas calmadas y transparentes y el paisaje donde la sierra se encuentra con el mar.",
+		"whereToSee": "Playa del Creiro, aguas turquesa, antiguas ruinas romanas y vistas a la Pedra da Anicha.",
+		"curiosity": "La calidad del agua y la riqueza marina hacen de esta zona uno de los mejores lugares de Portugal para hacer snorkel."
+	}
+},
+"birdsSpecies": {
+	"gannet": {
+		"name": "Alcatraz",
+		"subtitle": "El ave marina de mayor tamaño que se observa en la costa portuguesa"
+	},
+	"cory": {
+		"name": "Pardela cenicienta",
+		"subtitle": "Ave oceánica muy común frente a la costa portuguesa"
+	},
+	"yellowlegged": {
+		"name": "Gaviota de patas amarillas",
+		"subtitle": "La gaviota más común en la costa de Arrábida"
+	},
+	"shag": {
+		"name": "Cormorán moñudo",
+		"subtitle": "Excelente buceador costero"
+	},
+	"pallidswift": {
+		"name": "Vencejo pálido",
+		"subtitle": "Especialista en vuelos rápidos junto a los acantilados"
+	},
+	"peregrine": {
+		"name": "Halcón peregrino",
+		"subtitle": "El animal más rápido del planeta"
+	}
+}
+}

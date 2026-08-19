@@ -1,0 +1,62 @@
+[
+  {
+    "id": "bottlenose",
+    "name": "Bottlenose Dolphin",
+    "scientificName": "Tursiops truncatus",
+    "subtitle": "Resident of the Sado Estuary",
+    "image": "images/cetaceans/bottlenose.jpg",
+    "description": "The bottlenose dolphin is the iconic species of the Sado Estuary. This resident population is one of the few estuarine dolphin communities in Europe and one of the greatest natural symbols of the Setúbal region.",
+    "length": "2.5–4 m",
+    "weight": "200–650 kg",
+    "diet": "Fish, squid and cuttlefish",
+    "lifespan": "40–50 years",
+    "status": "Least Concern (IUCN)",
+    "whereToSee": "Present in the Sado Estuary throughout the year. It can also be seen near the estuary entrance while navigating towards the Atlantic Ocean.",
+    "curiosity": "Just like a fingerprint, every dorsal fin has unique marks and notches, allowing each dolphin to be individually identified throughout its life."
+  },
+  {
+    "id": "common",
+    "name": "Common Dolphin",
+    "scientificName": "Delphinus delphis",
+    "subtitle": "Frequently observed species",
+    "image": "images/cetaceans/common.jpg",
+    "description": "This is the second most frequently observed species during our tours. It lives in large groups and is well known for its speed, energy and spectacular leaps alongside boats.",
+    "length": "1.9–2.5 m",
+    "weight": "70–135 kg",
+    "diet": "Fish, squid and small cephalopods",
+    "lifespan": "25–35 years",
+    "status": "Least Concern (IUCN)",
+    "whereToSee": "Most commonly encountered offshore during trips into the Atlantic Ocean.",
+    "curiosity": "It can swim at speeds exceeding 50 km/h and is one of the most agile dolphin species. When relaxed, it often approaches the bow of the boat to surf the pressure wave."
+  },
+  {
+    "id": "striped",
+    "name": "Striped Dolphin",
+    "scientificName": "Stenella coeruleoalba",
+    "subtitle": "Highly active oceanic species",
+    "image": "images/cetaceans/striped.jpg",
+    "description": "The striped dolphin is a truly oceanic species living in deep offshore waters. It is highly active, fast-swimming and frequently performs spectacular aerial leaps.",
+    "length": "2.0–2.6 m",
+    "weight": "90–150 kg",
+    "diet": "Fish, squid and crustaceans",
+    "lifespan": "35–45 years",
+    "status": "Least Concern (IUCN)",
+    "whereToSee": "Occasionally encountered offshore when sea conditions are calm.",
+    "curiosity": "Its name comes from the distinctive dark stripes running from the eyes along the sides of the body."
+  },
+  {
+    "id": "orca",
+    "name": "Orca",
+    "scientificName": "Orcinus orca",
+    "subtitle": "Occasional visitor to the Portuguese coast",
+    "image": "images/cetaceans/orca.jpg",
+    "description": "Although rare along the Portuguese coast, orcas may be seen during the Atlantic bluefin tuna migration. Individuals recorded around the Iberian Peninsula belong to the Iberian orca subpopulation, which specialises in hunting this species.",
+    "length": "5.5–9 m",
+    "weight": "3–6 tonnes",
+    "diet": "Primarily Atlantic bluefin tuna, but also other fish and cephalopods",
+    "lifespan": "50–80 years",
+    "status": "Critically Endangered (Iberian subpopulation)",
+    "whereToSee": "Very rarely observed. Sightings may occur during the seasonal migration of Atlantic bluefin tuna.",
+    "curiosity": "Sightings along the Portuguese coast are often linked to the migration of Atlantic bluefin tuna, their preferred prey in Iberian waters."
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "bottlenose",
+    "name": "Delfino maggiore",
+    "scientificName": "Tursiops truncatus",
+    "subtitle": "Residente dell'Estuario del Sado",
+    "image": "images/cetaceans/bottlenose.jpg",
+    "description": "Il tursiope comune è la specie simbolo dell'Estuario del Sado. La popolazione residente è una delle poche comunità estuarine d'Europa e rappresenta uno dei principali simboli naturali della regione di Setúbal.",
+    "length": "2,5–4 m",
+    "weight": "200–650 kg",
+    "diet": "Pesci, calamari e seppie",
+    "lifespan": "40–50 anni",
+    "status": "Minima preoccupazione (IUCN)",
+    "whereToSee": "Nell'Estuario del Sado tutto l'anno. È osservabile anche durante le uscite in mare aperto.",
+    "curiosity": "Proprio come un'impronta digitale, ogni pinna dorsale porta segni e incisioni uniche che permettono di identificare individualmente gli esemplari nel tempo."
+  },
+  {
+    "id": "common",
+    "name": "Delfino comune",
+    "scientificName": "Delphinus delphis",
+    "subtitle": "Specie frequentemente osservata",
+    "image": "images/cetaceans/common.jpg",
+    "description": "È la seconda specie più osservata durante i nostri tour. Vive in grandi gruppi ed è nota per la sua velocità, energia e per i salti che spesso compie vicino alle imbarcazioni.",
+    "length": "1,9–2,5 m",
+    "weight": "70–135 kg",
+    "diet": "Pesci, calamari e piccoli cefalopodi",
+    "lifespan": "25–35 anni",
+    "status": "Minima preoccupazione (IUCN)",
+    "whereToSee": "Più frequente in mare aperto. Osservabile regolarmente durante le uscite nell'Atlantico.",
+    "curiosity": "Può nuotare a velocità superiori a 50 km/h ed è una delle specie più agili dell'oceano. Quando sono rilassati, spesso si avvicinano alla prua della barca per sfruttare l'onda creata dall'imbarcazione."
+  },
+  {
+    "id": "striped",
+    "name": "Stenella striata",
+    "scientificName": "Stenella coeruleoalba",
+    "subtitle": "Specie oceanica molto attiva",
+    "image": "images/cetaceans/striped.jpg",
+    "description": "Il delfino striato è tipicamente una specie oceanica che vive in acque profonde. È molto attivo, si sposta rapidamente e spesso esegue salti spettacolari in superficie.",
+    "length": "2,0–2,6 m",
+    "weight": "90–150 kg",
+    "diet": "Pesci, calamari e crostacei",
+    "lifespan": "35–45 anni",
+    "status": "Minima preoccupazione (IUCN)",
+    "whereToSee": "Specie oceanica. Appare occasionalmente in acque calme quando la barca si allontana dalla costa.",
+    "curiosity": "Deve il suo nome alle bande scure che percorrono i lati del corpo dalla testa alle pinne."
+  },
+  {
+  "id": "orca",
+  "name": "Orca",
+  "scientificName": "Orcinus orca",
+  "subtitle": "Visitatore occasionale della costa portoghese",
+  "image": "images/cetaceans/orca.jpg",
+  "description": "Sebbene rara, l'orca può essere osservata durante le migrazioni del tonno rosso. Gli individui che passano vicino alla Penisola Iberica appartengono alla popolazione di orche iberiche, nota per la sua specializzazione nella caccia a questa preda.",
+  "length": "5,5–9 m",
+  "weight": "3–6 tonnellate",
+  "diet": "Principalmente tonno rosso, ma anche altri pesci e cefalopodi",
+  "lifespan": "50–80 anni",
+  "status": "Criticamente minacciata (popolazione di orche iberiche)",
+  "whereToSee": "Osservazioni molto rare. Può apparire durante il passaggio degli stormi di tonno rosso al largo della costa portoghese.",
+  "curiosity": "Le osservazioni di orche sono spesso associate alla migrazione del tonno rosso, la loro preda preferita nella Penisola Iberica."
+}
+]

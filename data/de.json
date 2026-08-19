@@ -1,0 +1,164 @@
+{
+  "siteTitle": "Longitude Sea Guide",
+  "tagline": "Entdecke das Meeresleben und die Küste der Arrábida",
+
+  "cetaceans": {
+    "title": "🐬 Cetaceans",
+    "description": "Lerne die Arten kennen, die du während der Tour sehen kannst."
+  },
+
+  "birds": {
+    "title": "🦅 Meeresvögel",
+    "description": "Entdecke die markantesten Vögel der Arrábida-Küste."
+  },
+
+  "arrabida": {
+    "title": "🏞 Arrábida",
+    "description": "Erkunde ihre Geschichte, Geologie und bemerkenswerte Orte."
+  },
+
+  "faq": {
+  "title": "❓ FAQ",
+  "description": "Einige interessante Fakten über Delfine, die Serra da Arrábida und den Parque Marino Professor Luiz Saldanha.",
+
+  "faq_q1": "Wie schlafen Delfine?",
+  "faq_a1": "Delfine schlafen jeweils nur mit einer Gehirnhälfte, ein Prozess, der als unihemisphärischer Schlaf bekannt ist. Während eine Hälfte ruht, bleibt die andere wach, um die Atmung zu kontrollieren, die Umgebung zu überwachen und die Sicherheit der Gruppe zu gewährleisten.",
+
+  "faq_q2": "Kann ich mit wilden Delfinen schwimmen?",
+  "faq_a2": "Nein. In Portugal ist es verboten, mit wilden Delfinen zu schwimmen oder zu interagieren. Diese Regel schützt die Tiere vor Störungen, reduziert Stress und ermöglicht ihnen, ihr natürliches Verhalten beizubehalten.",
+
+  "faq_q3": "Warum schwimmen Delfine neben Booten?",
+  "faq_a3": "Viele Arten nutzen die Bugwelle eines Bootes, um sich mit weniger Energieaufwand fortzubewegen. Außerdem sind Delfine sehr neugierig und nähern sich manchmal einfach, um ihre Umgebung zu erkunden.",
+
+  "faq_q4": "Wie alt ist die Serra da Arrábida?",
+  "faq_a4": "Die geologische Entstehung der Serra da Arrábida begann vor etwa 150 Millionen Jahren im Jura. Die Verschiebung der tektonischen Platten formte die Landschaft, die wir heute sehen.",
+
+  "faq_q5": "Warum ist Arrábida Teil des UNESCO-Biosphärenreservats?",
+  "faq_a5": "Arrábida ist wegen seiner außergewöhnlichen Vielfalt an Lebensräumen, Arten und Landschaften Teil des Biosphärenreservats. Diese Anerkennung fördert Naturschutz, wissenschaftliche Forschung und nachhaltige Nutzung natürlicher Ressourcen.",
+
+  "faq_q6": "Warum ist das Wasser in Arrábida so klar?",
+  "faq_a6": "Die Klarheit des Wassers beruht auf mehreren Faktoren: geringer Gehalt an Schwebstoffen, überwiegend felsige Meeresböden und gute Umweltqualität. Phytoplankton und Zooplankton sind wesentlich für die Nahrungskette; bei verstärkter Verbreitung kann das Wasser grünlicher erscheinen, ohne dass dies eine Verschlechterung der Qualität bedeutet.",
+
+  "faq_q7": "Was ist der Parque Marino Professor Luiz Saldanha?",
+  "faq_a7": "Der Parque Marino Professor Luiz Saldanha ist das Meeresschutzgebiet des Parque Natural da Arrábida. Er erstreckt sich ungefähr von Praia da Figueirinha (Setúbal) bis Praia da Foz (Sesimbra) und schützt rund 53 km² mariner Ökosysteme. Der Park hat verschiedene Schutzzonen, um Erhaltungsmaßnahmen mit nachhaltigen menschlichen Aktivitäten zu vereinen.",
+
+  "faq_q8": "Warum sind die Seegraswiesen verschwunden?",
+  "faq_a8": "Seegraswiesen, gebildet von Pflanzen wie Zostera noltei, sind wichtig für Sauerstoffproduktion, Kohlenstoffbindung und als Lebensraum für viele Arten. In den letzten Jahrzehnten sind sie wegen Verschmutzung, Küstenentwicklung, Ankern und Lebensraumzerstörung stark zurückgegangen. Es laufen derzeit Restaurationsprojekte zur Wiederherstellung dieser Lebensräume im Sado-Ästuar und an der Arrábida-Küste."
+},
+
+  "species": {
+    "bottlenose": {
+      "name": "Großer Tümmler",
+      "subtitle": "Ansässig im Sado-Ästuar"
+    },
+    "common": {
+      "name": "Gewöhnlicher Delfin",
+      "subtitle": "Häufig beobachtete Art"
+    },
+    "striped": {
+      "name": "Streifendelfin",
+      "subtitle": "Sehr aktive ozeanische Art"
+    },
+    "orca": {
+      "name": "Schwertwal",
+      "subtitle": "Gelegentlicher Besucher der portugiesischen Küste"
+    }
+   },
+  "speciesDetail": {
+    "description": "Beschreibung",
+    "length": "Länge",
+    "weight": "Gewicht",
+    "diet": "Ernährung",
+    "lifespan": "Lebenserwartung",
+    "status": "Erhaltungsstatus",
+    "curiosity": "Interessante Tatsache",
+    "whereToSee": "Wo zu sehen",
+    "back": "← Zurück zu den Cétacés",
+    "backBirds": "← Zurück zu den Meeresvögeln"
+}
+,
+"placeDetail": {
+  "description": "Beschreibung",
+  "whatToSee": "Was es zu sehen gibt",
+  "curiosity": "Wusstest du das?",
+  "back": "← Zurück zu Arrábida"
+},
+"arrabidaSpecies": {
+  "lagosteiros": {
+    "name": "Lagosteiros-Höhle",
+    "subtitle": "Küstenformation in Arrábida",
+    "description": "Eine Meeresgrotte, geformt durch die Kraft des Meeres über Tausende von Jahren.",
+    "whereToSee": "Felsformationen und Meereszugang der Grotte",
+    "curiosity": "Der Name stammt von den zahlreichen Hummern, die früher in den Felsspalten Schutz fanden."
+  },
+  "biblioteca": {
+    "name": "Natürliche Bibliothek",
+    "subtitle": "Geologie der Serra da Arrábida",
+    "description": "Eine beeindruckende Folge vertikaler Kalksteinschichten, die von der intensiven Deformation der Serra während ihrer Entstehung zeugen.",
+    "whereToSee": "Vertikale Kalksteinschichten, geologische Faltungen und eine der meistfotografierten Formationen an der Küste.",
+    "curiosity": "Diese Gesteine halfen Geologen, die Entstehungsgeschichte der Serra zu verstehen, die vor etwa 150 Millionen Jahren begann."
+  },
+  "alpertuche": {
+    "name": "Alpertuche-Strand",
+    "subtitle": "Ein versteckter Strand zwischen Gebirge und Meer",
+    "description": "Der Alpertuche-Strand ist eine kleine Bucht mit ruhigem, klarem Wasser. Der Zugang erfolgt über einen Fußweg oder per Boot und ist ein beliebter Ort für Kajak und Paddle.",
+    "whereToSee": "Kies- und Sandstrand, klares Wasser, mediterrane Vegetation und kalkhaltige Klippen.",
+    "curiosity": "Aufgrund seiner relativen Abgeschiedenheit bleibt es hier meist ruhig und gut erhalten."
+  },
+  "convento": {
+    "name": "Kloster von Arrábida",
+    "subtitle": "Ein franziskanisches Refugium zwischen Berg und Meer",
+    "description": "Gegründet 1542 von Frei Martinho de Santa Maria beherbergte das Kloster jahrhundertelang Franziskanermönche, die in der Natur Ruhe und Gebet suchten.",
+    "whereToSee": "Historisches Kloster, Gärten, Aussichtspunkte und die sieben Kapellen entlang des Hanges.",
+    "curiosity": "Die sieben Kapellen stehen für verschiedene Momente der Passion Christi und dienten den Mönchen als meditatives Pilgerweg."
+  },
+  "lapa": {
+    "name": "Santa-Margarida-Kapelle",
+    "subtitle": "Eine Kapelle, gebaut in einer Höhle",
+    "description": "Die Lapa de Santa Margarida ist eine kleine Kapelle in einer natürlichen Höhle mit Blick aufs Meer. Sie ist einer der symbolträchtigsten Orte der Arrábida.",
+    "whereToSee": "In die Felsen gehauene Kapelle und Meereszugang",
+    "curiosity": "Der Tradition nach wurde hier eine Marienstatue von Fischern gefunden, was zum Kult der Heiligen führte."
+  },
+  "forte": {
+    "name": "Fort Santa Maria",
+    "subtitle": "Küstenbefestigung, heute Museum",
+    "image": "images/arrabida/forte.JPG",
+    "description": "Im 17. Jahrhundert erbaut, um die Küste vor Piraten und Korsaren zu schützen; heute beherbergt das Fort das Ozeanographische Museum mit maritimem Erbe der Arrábida.",
+    "whatToSee": "Historische Befestigung, Ozeanographisches Museum und Panoramablicke auf den Portinho da Arrábida.",
+    "curiosity": "Die strategische Lage ermöglichte die Kontrolle des gesamten Zugangs zur Bucht des Portinho."
+  },
+  "portinho": {
+    "name": "Portinho da Arrábida und Creiro-Strand",
+    "subtitle": "Die bekannteste Postkarte der Arrábida",
+    "description": "Der Portinho da Arrábida ist einer der emblematischsten Orte Portugals, bekannt für ruhige, klare Gewässer und die einzigartige Landschaft, wo das Gebirge auf das Meer trifft.",
+    "whereToSee": "Creiro-Strand, türkisfarbene Gewässer, alte römische Ruinen und Aussicht auf die Pedra da Anicha.",
+    "curiosity": "Die Wasserqualität und die marine Vielfalt machen dieses Gebiet zu einem der besten Orte Portugals zum Schnorcheln."
+  }
+},
+"birdsSpecies": {
+  "gannet": {
+    "name": "Basstölpel",
+    "subtitle": "Der größte Seevogel, der an der portugiesischen Küste zu beobachten ist"
+  },
+  "cory": {
+    "name": "Ziegenmöwe",
+    "subtitle": "Sehr häufiger Meeresvogel vor der portugiesischen Küste"
+  },
+  "yellowlegged": {
+    "name": "Mittelmeergelbschenkelmöwe",
+    "subtitle": "Die häufigste Möwenart an der Arrábida-Küste"
+  },
+  "shag": {
+    "name": "Kormoran",
+    "subtitle": "Ausgezeichneter Küstentaucher"
+  },
+  "pallidswift": {
+    "name": "Blasssegler",
+    "subtitle": "Spezialist für schnelle Flüge an Klippen"
+  },
+  "peregrine": {
+    "name": "Wanderfalke",
+    "subtitle": "Das schnellste Tier der Welt"
+  }
+}
+}

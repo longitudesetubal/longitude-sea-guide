@@ -1,0 +1,62 @@
+[ 
+  {
+    "id": "bottlenose",
+    "name": "Delfín mular",
+    "scientificName": "Tursiops truncatus",
+    "subtitle": "Residente del estuario del Sado",
+    "image": "images/cetaceans/bottlenose.jpg",
+    "description": "El delfín mular es la especie emblemática del estuario del Sado. La población residente es una de las pocas comunidades estuarinas de Europa y representa uno de los principales símbolos naturales de la región de Setúbal.",
+    "length": "2,5–4 m",
+    "weight": "200–650 kg",
+    "diet": "Peces, calamares y sepias",
+    "lifespan": "40–50 años",
+    "status": "Preocupación menor (IUCN)",
+    "whereToSee": "En el estuario del Sado durante todo el año. También puede verse al salir hacia el océano durante la navegación.",
+    "curiosity": "Al igual que una huella digital, cada aleta dorsal presenta marcas únicas que permiten identificar individualmente a cada delfín a lo largo de su vida."
+  },
+  {
+    "id": "common",
+    "name": "Delfín común",
+    "scientificName": "Delphinus delphis",
+    "subtitle": "Especie observada con frecuencia",
+    "image": "images/cetaceans/common.jpg",
+    "description": "Es la segunda especie más observada durante nuestras excursiones. Vive en grupos numerosos y es conocida por su velocidad, energía y los saltos que realiza junto a las embarcaciones.",
+    "length": "1,9–2,5 m",
+    "weight": "70–135 kg",
+    "diet": "Peces, calamares y pequeños cefalópodos",
+    "lifespan": "25–35 años",
+    "status": "Preocupación menor (IUCN)",
+    "whereToSee": "Más frecuente en mar abierto. Observado regularmente durante las salidas al Atlántico.",
+    "curiosity": "Puede nadar a velocidades superiores a 50 km/h y es una de las especies más ágiles del océano. Cuando están relajados, es común que se acerquen a la proa del barco para aprovechar la ola creada por la embarcación."
+  },
+  {
+    "id": "striped",
+    "name": "Delfín listado",
+    "scientificName": "Stenella coeruleoalba",
+    "subtitle": "Especie oceánica muy activa",
+    "image": "images/cetaceans/striped.jpg",
+    "description": "El delfín listado es una especie típicamente oceánica que vive en aguas profundas. Es muy activo, se desplaza rápidamente y realiza con frecuencia saltos espectaculares en la superficie.",
+    "length": "2,0–2,6 m",
+    "weight": "90–150 kg",
+    "diet": "Peces, calamares y crustáceos",
+    "lifespan": "35–45 años",
+    "status": "Preocupación menor (IUCN)",
+    "whereToSee": "Especie oceánica. Aparece ocasionalmente cuando el mar está tranquilo y la embarcación navega más a lo lejos.",
+    "curiosity": "Debe su nombre a las franjas oscuras que recorren los costados desde los ojos hasta las aletas."
+  },
+  {
+  "id": "orca",
+  "name": "Orca",
+  "scientificName": "Orcinus orca",
+  "subtitle": "Visitante ocasional de la costa portuguesa",
+  "image": "images/cetaceans/orca.jpg",
+  "description": "Aunque es rara en la costa portuguesa, la orca puede observarse durante la migración del atún rojo. Los individuos que pasan por la Península Ibérica pertenecen a la población de orcas ibéricas, conocida por su especialización en la caza de esta especie.",
+  "length": "5,5–9 m",
+  "weight": "3–6 toneladas",
+  "diet": "Principalmente atún rojo, pero también otros peces y cefalópodos",
+  "lifespan": "50–80 años",
+  "status": "Peligro crítico (población de orcas ibéricas)",
+  "whereToSee": "Observación muy rara. Puede aparecer durante el paso de cardúmenes de atún rojo frente a la costa portuguesa.",
+  "curiosity": "Las observaciones de orcas en la costa portuguesa suelen estar relacionadas con la migración del atún rojo, su presa preferida en la Península Ibérica."
+}
+]
