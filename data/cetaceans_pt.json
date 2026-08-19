@@ -1,0 +1,62 @@
+[
+  {
+    "id": "bottlenose",
+    "name": "Roaz-corvineiro",
+    "scientificName": "Tursiops truncatus",
+    "subtitle": "Residente do Estuário do Sado",
+    "image": "images/cetaceans/bottlenose.jpg",
+    "description": "O roaz-corvineiro é a espécie emblemática do Estuário do Sado. A população residente é uma das poucas comunidades estuarinas da Europa e representa um dos maiores símbolos naturais da região de Setúbal.",
+    "length": "2,5–4 m",
+    "weight": "200–650 kg",
+    "diet": "Peixes, lulas e chocos",
+    "lifespan": "40–50 anos",
+    "status": "Pouco Preocupante (IUCN)",
+    "whereToSee": "No Estuário do Sado durante todo o ano. Também pode ser observado na saída para o oceano durante a navegação.",
+    "curiosity": "Tal como uma impressão digital, cada barbatana dorsal tem marcas e cortes únicos, permitindo identificar individualmente cada roaz ao longo da vida."
+  },
+  {
+    "id": "common",
+    "name": "Golfinho-comum",
+    "scientificName": "Delphinus delphis",
+    "subtitle": "Espécie frequentemente observada",
+    "image": "images/cetaceans/common.jpg",
+    "description": "É a segunda espécie mais observada durante as nossas tours. Vive em grupos numerosos e é conhecida pela velocidade, energia e pelos saltos que frequentemente realiza junto às embarcações.",
+    "length": "1,9–2,5 m",
+    "weight": "70–135 kg",
+    "diet": "Peixes, lulas e pequenos cefalópodes",
+    "lifespan": "25–35 anos",
+    "status": "Pouco Preocupante (IUCN)",
+    "whereToSee": "Mais frequente em mar aberto. Observado regularmente durante as saídas para o Atlântico.",
+    "curiosity": "Pode nadar a velocidades superiores a 50 km/h e é uma das espécies mais ágeis do oceano. Quando estão descontraídos é comum aproximarem-se da proa do barco para aproveitar a onda criada pela embarcação."
+  },
+  {
+    "id": "striped",
+    "name": "Golfinho-riscado",
+    "scientificName": "Stenella coeruleoalba",
+    "subtitle": "Espécie oceânica muito ativa",
+    "image": "images/cetaceans/striped.jpg",
+    "description": "O golfinho-riscado é uma espécie tipicamente oceânica que vive em águas profundas. É muito ativo, desloca-se rapidamente e realiza frequentemente saltos espetaculares à superfície.",
+    "length": "2,0–2,6 m",
+    "weight": "90–150 kg",
+    "diet": "Peixes, lulas e crustáceos",
+    "lifespan": "35–45 anos",
+    "status": "Pouco Preocupante (IUCN)",
+    "whereToSee": "Espécie oceânica. Surge ocasionalmente quando o mar está calmo e a embarcação navega mais ao largo.",
+    "curiosity": "Recebe o nome pelas faixas escuras que percorrem os lados do corpo desde os olhos até às barbatanas."
+  },
+  {
+    "id": "orca",
+    "name": "Orca",
+    "scientificName": "Orcinus orca",
+    "subtitle": "Visitante ocasional da costa portuguesa",
+    "image": "images/cetaceans/orca.jpg",
+    "description": "Embora rara na costa portuguesa, a orca pode ser observada durante a migração do atum-rabilho. Os indivíduos que passam pela Península Ibérica pertencem à população de orcas ibéricas, conhecida pela sua especialização na caça desta espécie.",
+    "length": "5,5–9 m",
+    "weight": "3–6 toneladas",
+    "diet": "Principalmente atum-rabilho, mas também outros peixes e cefalópodes",
+    "lifespan": "50–80 anos",
+    "status": "Perigo Crítico (população de orcas ibéricas)",
+    "whereToSee": "Observação muito rara. Pode surgir durante a passagem dos cardumes de atum-rabilho ao largo da costa portuguesa.",
+    "curiosity": "As observações de orcas na costa portuguesa estão frequentemente associadas à migração do atum-rabilho, a sua presa preferencial na Península Ibérica."
+  }
+]
